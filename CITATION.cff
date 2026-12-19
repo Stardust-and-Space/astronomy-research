@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository, its code or its data analyses, please cite it as below."
+title: "Astronomy Research: Open Source, Reproducible Astronomy Data Analysis"
+type: software
+authors:
+  - given-names: Ali Ahmad Khan
+repository-code: "https://github.com/Stardust-and-Space/astronomy-research"
+license: MIT
+date-released: 2026-12-19
+abstract: "Open, reproducible astronomy research from Stardust & Space: Python analyses of public exoplanet, stellar and deep space data, with code, figures and citation files for each article and paper."
+keywords:
+  - astronomy
+  - astrophysics
+  - exoplanets
+  - open science
+  - reproducible research
+  - data analysis
+  - Python
