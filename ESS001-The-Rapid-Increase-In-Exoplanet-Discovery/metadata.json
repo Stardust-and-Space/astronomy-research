@@ -1,0 +1,19 @@
+{
+  "title": "The Rapid Increase In Exoplanet Discovery",
+  "slug": "six-thousand-worlds",
+  "type": "essay",
+  "status": "published",
+  "version": "1.0",
+  "date": "2026-12-19",
+  "author": "Ali Ahmad Khan",
+  "description": "How astronomers went from zero known exoplanets to 6,488, and why two methods found almost all of them.",
+  "keywords": ["exoplanets", "transit method", "radial velocity", "Kepler", "TESS", "NASA Exoplanet Archive"],
+  "data": {
+    "source": "NASA Exoplanet Archive",
+    "table": "pscomppars",
+    "accessed": "2026-12-18",
+    "records": 6488
+  },
+  "figures": ["fig1_per_year.png", "fig2_by_method.png"],
+  "license": "CC BY 4.0",
+}
