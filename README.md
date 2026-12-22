@@ -4,7 +4,7 @@
 
 # Astronomy Research
 
-### Open source, reproducible astronomy: exoplanet, star and deep space data analysis in Python
+### Open source astronomy research: exoplanets, stars, galaxies and deep space data using NASA, TESS and Gaia data. Code, datasets, figures and citations.
 
 *Every number in our articles has a script, a dataset and a date behind it. Come and check.*
 
