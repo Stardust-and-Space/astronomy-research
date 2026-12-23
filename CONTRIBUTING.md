@@ -19,7 +19,7 @@ You do not need a degree. You need curiosity and a willingness to show your work
 3. **Make it rerunnable.** Numbered scripts (`01_download.py`, `02_clean.py`, ...) should take a stranger from nothing to your figures.
 4. **Pin your environment.** Include an `environment.yml` or `requirements.txt` with versions.
 5. **Say what you did not show.** Every project README names its limits. Selection effects, small samples and missing data belong there.
-6. **Cite everything.** Papers, datasets and software go in `references.bib`. Use the acknowledgment each archive asks for.
+6. **Cite everything.** Papers, datasets and software. Use the acknowledgment each archive asks for.
 7. **No invented results.** Never edit numbers by hand. If a figure changes, the script changes.
 8. **Own your AI assistance.** If a tool helped write code or text, say so in the pull request, and check every number and citation yourself.
 
