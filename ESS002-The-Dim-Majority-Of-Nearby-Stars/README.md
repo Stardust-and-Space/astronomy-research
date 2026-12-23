@@ -4,7 +4,7 @@
 
 We compare the stars visible to the naked eye (apparent magnitude 6.0 or brighter) with every catalogued star within 10 parsecs (about 33 light years) of the Sun, using the HYG star database.
 
-* **Read the essay:** https://YOUR-SITE/articles/the-dim-majority
+* **Read the essay:** [Check Release!](https://github.com/Stardust-and-Space/astronomy-research/releases/tag/ESS002)
 * **Data:** HYG v4.1, downloaded 2026-12-23 (see `data/README.md`)
 * **Reproduce:** see below
 * **Status:** published essay, not peer reviewed
