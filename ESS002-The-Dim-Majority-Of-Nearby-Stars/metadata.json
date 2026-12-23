@@ -1,0 +1,21 @@
+{
+  "title": "The Dim Majority: Your Real Stellar Neighbours Are Almost All Invisible",
+  "slug": "the-dim-majority",
+  "type": "essay",
+  "status": "published",
+  "version": "1.0",
+  "date": "2026-12-23",
+  "author": "Ali Ahmad Khan",
+  "description": "Of the 324 catalogued stars within 33 light years, 85% cannot be seen without a telescope. A look at what the night sky shows us and what it hides.",
+  "keywords": ["nearby stars", "Hertzsprung Russell diagram", "red dwarfs", "white dwarfs", "naked eye stars", "HYG database", "stellar neighbourhood"],
+  "data": {
+    "source": "HYG star database v4.1",
+    "license": "CC BY-SA 4.0",
+    "accessed": "2026-12-23",
+    "sha256_file": "data/hygdata_v41.sha256",
+    "records_with_distance": 109400
+  },
+  "figures": ["fig1_hr_diagram.png", "fig2_spectral_shares.png"],
+  "results": "results/summary.json",
+  "license": {"code": "MIT", "figures_and_results": "CC BY-SA 4.0"}
+}
