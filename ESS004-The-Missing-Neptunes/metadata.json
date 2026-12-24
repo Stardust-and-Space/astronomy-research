@@ -1,0 +1,17 @@
+{
+  "id": "ESS004",
+  "title": "The Missing Neptunes",
+  "slug": "ESS004-The-Missing-Neptunes",
+  "type": "essay",
+  "status": "published",
+  "version": "1.0",
+  "date": "2026-12-24",
+  "author": "Ali Ahmad Khan",
+  "description": "Of 640 planets that orbit in three days or less, only 70 are Neptune sized. A look at the Neptune desert in public exoplanet data.",
+  "keywords": ["Neptune desert", "hot Jupiters", "exoplanet radius", "orbital period", "Open Exoplanet Catalogue", "transit method"],
+  "data": {"source": "Open Exoplanet Catalogue", "license": "MIT", "accessed": "2026-12-24", "sha256_file": "data/open_exoplanet_catalogue.sha256"},
+  "pdf": "ESS004-The-Missing-Neptunes.pdf",
+  "figures": ["fig1_radius_vs_period.png", "fig2_size_mix_by_period.png", "fig1_radius_vs_period_light.png", "fig2_size_mix_by_period_light.png"],
+  "results": ["results/summary.json", "results/counts_by_period_and_size.csv"],
+  "license": {"code": "MIT", "text_figures_results": "CC BY 4.0"}
+}

@@ -1,0 +1,41 @@
+{
+  "data_sha256": "0a27f7bbac5e66234ee5687fe672b4d127de240768a2f569317426c9d367204b",
+  "rows_in_file": 5414,
+  "confirmed_planets": 5288,
+  "planets_with_radius_and_period": 4042,
+  "found_by_transit_pct": 96.6,
+  "newest_discovery_year": 2023,
+  "shortest_period_days": 0.18,
+  "by_period_band": {
+    "up to 3 days": {
+      "n": 640,
+      "under 2 Earth radii": 365,
+      "2 to 6 Earth radii": 70,
+      "6 Earth radii and up": 205,
+      "neptune_zone_pct": 10.9
+    },
+    "3 to 10 days": {
+      "n": 1535,
+      "under 2 Earth radii": 630,
+      "2 to 6 Earth radii": 507,
+      "6 Earth radii and up": 398,
+      "neptune_zone_pct": 33.0
+    },
+    "10 to 100 days": {
+      "n": 1612,
+      "under 2 Earth radii": 433,
+      "2 to 6 Earth radii": 1052,
+      "6 Earth radii and up": 127,
+      "neptune_zone_pct": 65.3
+    },
+    "over 100 days": {
+      "n": 255,
+      "under 2 Earth radii": 17,
+      "2 to 6 Earth radii": 101,
+      "6 Earth radii and up": 137,
+      "neptune_zone_pct": 39.6
+    }
+  },
+  "neptune_zone_under_1_day": 6,
+  "all_planets_under_1_day": 119
+}
