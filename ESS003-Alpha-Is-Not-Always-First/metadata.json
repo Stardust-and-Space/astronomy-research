@@ -1,0 +1,17 @@
+{
+  "id": "ESS003",
+  "title": "Alpha Is Not Always First",
+  "slug": "ESS003-Alpha-Is-Not-Always-First",
+  "type": "essay",
+  "status": "published",
+  "version": "1.0",
+  "date": "2026-12-23",
+  "author": "Ali Ahmad Khan",
+  "description": "Alpha is the brightest star in its constellation in 58 of 84 cases. A check of the old naming rule against a modern star catalog.",
+  "keywords": ["Bayer designation", "Greek letter stars", "brightest star in constellation", "Alpha Orionis", "Betelgeuse", "Rigel", "HYG database"],
+  "data": {"source": "HYG star database v4.1", "license": "CC BY-SA 4.0", "accessed": "2026-12-23", "sha256_file": "data/hygdata_v41.sha256"},
+  "pdf": "ESS003-Alpha-Is-Not-Always-First.pdf",
+  "figures": ["fig1_alpha_gap.png", "fig2_brightest_letter.png", "fig1_alpha_gap_light.png", "fig2_brightest_letter_light.png"],
+  "results": ["results/summary.json", "results/per_constellation.csv"],
+  "license": {"code": "MIT", "figures_and_results": "CC BY-SA 4.0"}
+}
