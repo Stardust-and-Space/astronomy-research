@@ -1,0 +1,117 @@
+{
+  "data_sha256": "d9f69fd86bbf90a4e4d52b4c5c53eacfa6dfc0bfdef85bfd94f095e0bebe4ebd",
+  "lettered_stars": 1537,
+  "constellations": 88,
+  "constellations_with_alpha": 84,
+  "constellations_without_alpha": 4,
+  "alpha_is_brightest": 58,
+  "alpha_is_brightest_pct": 69.0,
+  "alpha_not_brightest": 26,
+  "alpha_within_half_mag_of_brightest": 76,
+  "alpha_within_half_mag_pct": 90.5,
+  "alpha_more_than_one_mag_fainter": 4,
+  "median_alpha_rank": 1.0,
+  "worst_alpha_rank": 15,
+  "brightest_letter_counts": {
+    "Alpha": 56,
+    "Beta": 17,
+    "Gamma": 7,
+    "Delta": 2,
+    "Epsilon": 3,
+    "Zeta": 1,
+    "Eta": 1,
+    "Nu": 1
+  },
+  "top_offenders": [
+    {
+      "constellation": "Sgr",
+      "alpha": "Rukbat",
+      "alpha_mag": 3.96,
+      "brighter": "Kaus Australis",
+      "letter": "Epsilon",
+      "brighter_mag": 1.79,
+      "gap": 2.17
+    },
+    {
+      "constellation": "Crv",
+      "alpha": "Alchiba",
+      "alpha_mag": 4.02,
+      "brighter": "Gienah",
+      "letter": "Gamma",
+      "brighter_mag": 2.58,
+      "gap": 1.44
+    },
+    {
+      "constellation": "Dra",
+      "alpha": "Thuban",
+      "alpha_mag": 3.67,
+      "brighter": "Eltanin",
+      "letter": "Gamma",
+      "brighter_mag": 2.24,
+      "gap": 1.43
+    },
+    {
+      "constellation": "Oct",
+      "alpha": NaN,
+      "alpha_mag": 5.13,
+      "brighter": NaN,
+      "letter": "Nu",
+      "brighter_mag": 3.73,
+      "gap": 1.4
+    },
+    {
+      "constellation": "Sge",
+      "alpha": "Sham",
+      "alpha_mag": 4.39,
+      "brighter": NaN,
+      "letter": "Gamma",
+      "brighter_mag": 3.51,
+      "gap": 0.88
+    },
+    {
+      "constellation": "Cap",
+      "alpha": "Algedi",
+      "alpha_mag": 3.58,
+      "brighter": "Deneb Algedi",
+      "letter": "Delta",
+      "brighter_mag": 2.85,
+      "gap": 0.73
+    },
+    {
+      "constellation": "Cnc",
+      "alpha": "Acubens",
+      "alpha_mag": 4.26,
+      "brighter": "Tarf",
+      "letter": "Beta",
+      "brighter_mag": 3.53,
+      "gap": 0.73
+    },
+    {
+      "constellation": "Crt",
+      "alpha": "Alkes",
+      "alpha_mag": 4.08,
+      "brighter": NaN,
+      "letter": "Delta",
+      "brighter_mag": 3.56,
+      "gap": 0.52
+    },
+    {
+      "constellation": "Cet",
+      "alpha": "Menkar",
+      "alpha_mag": 2.54,
+      "brighter": "Diphda",
+      "letter": "Beta",
+      "brighter_mag": 2.04,
+      "gap": 0.5
+    },
+    {
+      "constellation": "Gem",
+      "alpha": "Castor",
+      "alpha_mag": 1.58,
+      "brighter": "Pollux",
+      "letter": "Beta",
+      "brighter_mag": 1.16,
+      "gap": 0.42
+    }
+  ]
+}
