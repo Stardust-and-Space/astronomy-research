@@ -1,0 +1,19 @@
+{
+  "id": "ART001",
+  "title": "Where We Look for Planets",
+  "slug": "ART001-Where-We-Look-For-Planets",
+  "type": "article",
+  "status": "published",
+  "version": "1.0",
+  "date": "2026-12-24",
+  "author": "Ali Ahmad Khan",
+  "description": "Red dwarfs are 56.6% of nearby stars but only 7.7% of planet hosts. A comparison of where we looked with what is out there.",
+  "keywords": ["exoplanet host stars", "red dwarfs", "selection bias", "detection methods", "stellar metallicity", "Open Exoplanet Catalogue", "HYG database"],
+  "data": [
+    {"source": "Open Exoplanet Catalogue", "license": "MIT", "accessed": "2026-12-24", "sha256_file": "data/open_exoplanet_catalogue.sha256"},
+    {"source": "HYG star database v4.1", "license": "CC BY-SA 4.0", "accessed": "2026-12-24", "sha256_file": "data/hygdata_v41.sha256"}
+  ],
+  "pdf": "ART001-Where-We-Look-For-Planets.pdf",
+  "figures": ["fig1_hosts_vs_nearby.png", "fig2_distance_by_method.png", "fig3_metallicity.png", "fig1_hosts_vs_nearby_light.png", "fig2_distance_by_method_light.png", "fig3_metallicity_light.png"],
+  "license": {"code": "MIT", "figures_and_results": "CC BY-SA 4.0"}
+}

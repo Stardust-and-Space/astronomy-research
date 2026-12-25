@@ -1,0 +1,61 @@
+{
+  "data_sha256": {
+    "open_exoplanet_catalogue.csv": "0a27f7bbac5e66234ee5687fe672b4d127de240768a2f569317426c9d367204b",
+    "hygdata_v41.csv": "d9f69fd86bbf90a4e4d52b4c5c53eacfa6dfc0bfdef85bfd94f095e0bebe4ebd"
+  },
+  "confirmed_planets": 5288,
+  "host_systems": 4003,
+  "hosts_with_temperature": 3536,
+  "multi_planet_systems": 867,
+  "host_share_pct": {
+    "M": 7.7,
+    "K": 24.9,
+    "G": 46.8,
+    "F": 19.9,
+    "A and hotter": 0.7
+  },
+  "nearby_stars_25pc_classified": 2686,
+  "nearby_share_pct": {
+    "M": 56.6,
+    "K": 24.6,
+    "G": 11.0,
+    "F": 6.3,
+    "A and hotter": 1.5
+  },
+  "median_host_distance_ly": 1352.0,
+  "hosts_within_100ly": 284,
+  "hosts_with_distance": 3804,
+  "median_distance_ly_by_method": {
+    "RV": {
+      "hosts": 708,
+      "median_ly": 151.0
+    },
+    "imaging": {
+      "hosts": 77,
+      "median_ly": 159.0
+    },
+    "timing": {
+      "hosts": 15,
+      "median_ly": 1631.0
+    },
+    "transit": {
+      "hosts": 2801,
+      "median_ly": 1706.0
+    },
+    "microlensing": {
+      "hosts": 198,
+      "median_ly": 19716.0
+    }
+  },
+  "median_distance_ly_by_era": {
+    "up to 2009": 169.0,
+    "2010 to 2015": 1301.0,
+    "2016 on": 1628.0
+  },
+  "giant_hosts": 1175,
+  "giant_median_feh": 0.1,
+  "giant_share_feh_above0_pct": 66.6,
+  "small_hosts": 1732,
+  "small_median_feh": 0.0,
+  "small_share_feh_above0_pct": 48.9
+}
