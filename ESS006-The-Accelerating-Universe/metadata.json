@@ -1,0 +1,18 @@
+{
+  "id": "ESS006",
+  "title": "The Accelerating Universe in One File",
+  "slug": "ESS006-The-Accelerating-Universe-In-One-File",
+  "type": "essay",
+  "status": "published",
+  "version": "1.0",
+  "date": "2026-12-29",
+  "author": "Lucky",
+  "description": "A free supernova file and a short fit show why astronomers say the universe is speeding up: far explosions are about 39% dimmer than a matter only universe predicts.",
+  "keywords": ["accelerating universe", "dark energy", "Type Ia supernovae", "Hubble diagram", "Hubble constant", "cosmology", "Pantheon+"],
+  "data": {"source": "Pantheon+SH0ES distances", "accessed": "2026-12-29", "sha256_file": "data/pantheon_plus_sh0es.sha256"},
+  "pdf": "ESS006-The-Accelerating-Universe-In-One-File.pdf",
+  "figures": ["fig1_hubble_diagram.png", "fig2_residuals.png", "fig1_hubble_diagram_light.png", "fig2_residuals_light.png"],
+  "results": ["results/summary.json", "results/binned_residuals_vs_matter_only.csv"],
+  "license": {"code": "MIT", "text_figures_results": "CC BY 4.0"},
+  "url": "https://YOUR-SITE/ESS006-The-Accelerating-Universe-In-One-File"
+}
