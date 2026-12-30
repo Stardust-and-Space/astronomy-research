@@ -1,0 +1,46 @@
+{
+  "data_sha256": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+  "rows_in_file": 1701,
+  "supernovae_used": 1580,
+  "redshift_min": 0.01,
+  "redshift_max": 2.26,
+  "lcdm": {
+    "H0": 73.0,
+    "H0_err": 0.3,
+    "Omega_m": 0.35,
+    "Omega_m_err": 0.02,
+    "Omega_lambda": 0.65,
+    "chi2": 681.3
+  },
+  "matter_only": {
+    "H0": 67.4,
+    "chi2": 1331.1
+  },
+  "empty_universe": {
+    "H0": 71.2,
+    "chi2": 717.6
+  },
+  "chi2_difference_matter_only_minus_lcdm": 650.0,
+  "chi2_difference_empty_minus_lcdm": 36.0,
+  "chi2_per_dof_lcdm": 0.43,
+  "deceleration_parameter_q0": -0.48,
+  "acceleration_began_redshift": 0.55,
+  "acceleration_began_gyr_ago": 5.1,
+  "residual_vs_matter_only_mag_z_above_0p5": [
+    {
+      "z_range": "0.5 to 0.8",
+      "n": 180,
+      "mag": 0.22
+    },
+    {
+      "z_range": "0.8 to 1.2",
+      "n": 11,
+      "mag": 0.45
+    },
+    {
+      "z_range": "1.2 to 2.4",
+      "n": 19,
+      "mag": 0.53
+    }
+  ]
+}
